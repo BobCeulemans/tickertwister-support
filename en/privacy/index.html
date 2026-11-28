@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What Tickertwister Desktop keeps on your Mac, what external services receive when you use them, and how to delete your data.">
+  <title>Privacy policy · Tickertwister</title>
+  <link rel="icon" href="../../assets/icon.png">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="alternate" hreflang="nl" href="../../privacy/">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell masthead">
+    <a class="brand" href="../support/"><img src="../../assets/icon.png" alt="" width="40" height="40"> Tickertwister</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../support/">Support</a>
+      <a class="current" href="./" aria-current="page">Privacy</a>
+      <a class="lang" href="../../privacy/" lang="nl" hreflang="nl">Nederlands</a>
+    </nav>
+  </header>
+  <main id="main" class="shell content">
+    <h1>Privacy policy</h1>
+    <p class="intro">Tickertwister Desktop keeps your research dossier on your Mac. This policy explains when the app connects to an external service and what that service receives.</p>
+    <p>This policy covers Desktop 1.1.0 for macOS and this support website. We will add information about Tickertwister Mobile for iPhone and iPad when it becomes available.</p>
+    <p><small>Last updated <time datetime="2026-11-28">28 November 2026</time>.</small></p>
+    <div class="policy">
+      <section>
+        <h2>What stays on your Mac</h2>
+        <p>You can use a local profile without registering online. Saved analyses, valuation assumptions, personal notes, investment theses and AI responses stay in your local dossier or AI archive. The app does not automatically sync them to a cloud service.</p>
+        <p>For a password-protected profile, the app encrypts the dossier and AI archive. A <code>.ttdossier</code> export has its own password. Files from guest mode or earlier versions, individually exported analyses, printed PDFs and earlier backups may be unencrypted.</p>
+      </section>
+      <section>
+        <h2>When external services receive data</h2>
+        <p><strong>Prices and company data.</strong> When you fetch financial data, your Mac sends the requested ticker and relevant market or currency parameters to Yahoo Finance. Yahoo can see your IP address and the data requested. These requests exclude your personal notes. The app uses the yfinance library for some of these requests. Yahoo explains its use of cookies and identifiers in its <a href="https://legal.yahoo.com/ie/en/yahoo/privacy/index.html">privacy policy</a>.</p>
+        <p><strong>Reference interest rates.</strong> For valuations, the app requests interest rates from public sources, including the US Treasury and central banks. They receive the requested series or currency and can see your IP address.</p>
+        <p><strong>Company logos and links.</strong> Desktop 1.1.0 can contact a company website to fetch its logo. The site receives a request from your network address. If you follow an external link, such as opening a ticker in Apple Stocks, the destination’s privacy policy applies.</p>
+      </section>
+      <section>
+        <h2>If you use OpenAI</h2>
+        <p>The built-in calculations run on your Mac. Before an optional AI analysis, the app shows you the financial input it proposes to send. Once you confirm, it sends that input directly to the OpenAI API. The request excludes your personal notes and full dossier files. If you request a translation, the app sends the text of the previous AI response and the chosen language.</p>
+        <p>Your own API key authenticates the request to OpenAI. You can use it for the session or save it in macOS Keychain. The app excludes the key from the prompt and dossier exports. It sends <code>store: false</code> to ask OpenAI not to store the response for later retrieval. Processing and any retention by the provider are subject to <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI’s API data controls</a>.</p>
+      </section>
+      <section>
+        <h2>How to delete your data</h2>
+        <p>You can remove a company from your research dossier. Previously saved AI responses can be deleted separately in the AI archive. To remove an entire local profile, use profile management and enter your password. Delete your own exports, PDFs and backups wherever you saved them.</p>
+      </section>
+      <section>
+        <h2>Support and this website</h2>
+        <p>When you email Bob Ceulemans, he receives your address and anything you include so that he can respond. Use the same address to ask for access to or deletion of your support correspondence. Keep your dossier, passwords and API keys private. Reports you post on GitHub Issues are public.</p>
+        <p>GitHub Pages hosts this website. GitHub logs visitors’ IP addresses to help keep the service secure. Read more about <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">data collection by GitHub Pages</a>.</p>
+        <p>For privacy questions, email <a href="mailto:bceulemans@icloud.com">bceulemans@icloud.com</a>.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="shell footer"><span>© 2026 Bob Ceulemans</span><a href="../support/">Go to support</a></footer>
+</body>
+</html>
