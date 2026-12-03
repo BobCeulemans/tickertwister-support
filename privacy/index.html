@@ -22,8 +22,8 @@
   <main id="main" class="shell content">
     <h1>Privacybeleid</h1>
     <p class="intro">Tickertwister Desktop bewaart je onderzoeksdossier op je Mac. Hieronder lees je wanneer de app verbinding maakt met externe diensten en welke gegevens zij dan ontvangen.</p>
-    <p>Dit beleid geldt voor Desktop 1.1.0 op macOS en voor deze supportwebsite. Bij de komst van Tickertwister Mobile voegen we hier de informatie voor iPhone en iPad toe.</p>
-    <p><small>Laatst bijgewerkt op <time datetime="2026-11-30">30 november 2026</time>.</small></p>
+    <p>Dit beleid geldt voor Desktop 1.1.1 op macOS en voor deze supportwebsite. Bij de komst van Tickertwister Mobile voegen we hier de informatie voor iPhone en iPad toe.</p>
+    <p><small>Laatst bijgewerkt op <time datetime="2026-12-03">3 december 2026</time>.</small></p>
     <div class="policy">
       <section>
         <h2>Wat je Mac bewaart</h2>
@@ -34,13 +34,15 @@
         <h2>Wanneer externe diensten gegevens ontvangen</h2>
         <p><strong>Koersen en bedrijfsgegevens.</strong> Bij het ophalen van financiële gegevens stuurt je Mac de gevraagde ticker en relevante markt- of valutaparameters naar Yahoo Finance. Yahoo kan je IP-adres en de opgevraagde gegevens zien. De financiële aanvragen bevatten geen eigen notities. De app gebruikt hiervoor onder meer de bibliotheek yfinance. Yahoo beschrijft zijn verwerking van onder meer cookies en identificatoren in het <a href="https://legal.yahoo.com/ie/en/yahoo/privacy/index.html">privacybeleid van Yahoo</a>.</p>
         <p><strong>Referentierentes.</strong> Voor de waardering vraagt de app rentegegevens op bij openbare bronnen, waaronder de Amerikaanse Treasury en centrale banken. Zij ontvangen de gevraagde reeks of valuta en kunnen je IP-adres zien.</p>
-        <p><strong>Bedrijfslogo’s en links.</strong> Desktop 1.1.0 kan een bedrijfswebsite benaderen om een logo op te halen. Deze website ontvangt daarbij een verzoek vanaf je netwerkadres. Wanneer je een externe link opent, zoals een ticker in Apple Aandelen, geldt het privacybeleid van de bestemming.</p>
+        <p><strong>Bedrijfslogo’s en links.</strong> De app maakt op je Mac een embleem van de letters van de ticker. Om dat embleem te tonen stuurt de app geen verzoek naar de bedrijfswebsite. Wanneer je een externe link opent, zoals een ticker in Apple Aandelen, geldt het privacybeleid van de bestemming.</p>
         <p>Wil je stap voor stap zien welke aanvragen de app bij een tickeropzoeking verstuurt? Lees de <a href="../support/#technische-fiche">technische fiche voor Tickertwister Desktop</a>.</p>
       </section>
       <section>
-        <h2>Als je OpenAI gebruikt</h2>
-        <p>De ingebouwde berekeningen gebeuren op de Mac. Voor een optionele AI-analyse krijg je vooraf te zien welke financiële invoer de app wil versturen. Na jouw bevestiging gaat die invoer rechtstreeks naar de OpenAI API. Persoonlijke notities en volledige dossierbestanden vallen buiten die aanvraag. Bij een afzonderlijke vertaalopdracht stuurt de app de tekst van het eerdere AI-antwoord en de gekozen taal.</p>
-        <p>Je eigen API-sleutel dient als toegangsbewijs voor OpenAI. Je kunt die voor de sessie gebruiken of in de macOS-sleutelhanger bewaren. De sleutel komt niet in de prompt of de dossierexport. De app vraagt OpenAI met <code>store: false</code> het antwoord niet op te slaan voor later ophalen. Voor verwerking en eventuele bewaring bij de aanbieder gelden de <a href="https://developers.openai.com/api/docs/guides/your-data">gegevensvoorwaarden van de OpenAI API</a>.</p>
+        <h2>Als je optionele AI-functies gebruikt</h2>
+        <p>De ingebouwde berekeningen gebeuren op je Mac. Voor een optionele AI-interpretatie of -vertaling toont de app vóór verzending de gekozen aanbieder, het model en de gegevens die worden verstuurd. Pas na jouw bevestiging gaat de aanvraag rechtstreeks naar OpenAI, Google Gemini of Anthropic Claude, afhankelijk van je keuze.</p>
+        <p>Bij een interpretatie ontvangt de aanbieder de financiële cijfers, criteria, gewichten en scores van de geselecteerde bedrijven. Eigen notities, volledige dossiers en persoonlijke waarderingsaannames gaan niet mee. Bij een vertaling ontvangt de gekozen aanbieder de zeven onderdelen van het geselecteerde opgeslagen AI-antwoord en de doeltaal. Dat kan een andere aanbieder zijn dan die van het origineel.</p>
+        <p>Per lokaal profiel en aanbieder gebruik je je eigen API-sleutel. Je kunt die voor de sessie gebruiken of bewaren in de macOS-sleutelhanger. De sleutel dient voor authenticatie en gaat niet mee in de prompt of dossierexport. Als je de taal van de app of de aanbieder wijzigt, verstuurt de app op dat moment geen aanvraag.</p>
+        <p>De verwerking en eventuele bewaring hangen af van de aanbieder en de voorwaarden van je API-account. Lees de voorwaarden van <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI</a>, <a href="https://aistudio.google.com/docs/terms">Google Gemini</a> of <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic Claude</a>. Alleen voor de OpenAI Responses API vraagt de app met <code>store: false</code> om het antwoord niet te bewaren voor later ophalen. Dat is geen garantie dat OpenAI geen gegevens voor andere doeleinden bewaart.</p>
       </section>
       <section>
         <h2>Hoe je gegevens verwijdert</h2>
