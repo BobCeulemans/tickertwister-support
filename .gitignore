@@ -1,0 +1,18 @@
+# Generated output, local state and non-site exports
+/_site/
+.DS_Store
+__pycache__/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.mobileprovision
+*.dmg
+*.ipa
+*.pkg
+*.zip
+*.csv
+*.xlsx
+*.tickertwister
+*.pdf
